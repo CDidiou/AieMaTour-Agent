@@ -5,3 +5,4 @@ __pycache__/
 *.py[cod]
 .aiematour-agent/
 data/
+src/aiematour_agent.egg-info/
