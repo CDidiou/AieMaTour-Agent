@@ -1,5 +1,5 @@
-*.py   text
-*.yaml text
-*.yml  text
-*.toml text
-*.md   text
+*.py   text eol=crlf
+*.yaml text eol=crlf
+*.yml  text eol=crlf
+*.toml text eol=crlf
+*.md   text eol=crlf

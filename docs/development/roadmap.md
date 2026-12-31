@@ -6,12 +6,14 @@
 - [x] SQLite persistence
 - [x] CLI commands
 - [x] Unit tests
-- [ ] Run against the real AieMaTour repository and record results
 
-## V0.1 — Compare observations across scans
+## V0.2 — Structural understanding and change detection
 
-Possible next step after V0 validation: detect added, removed, and changed files between scans. Keep this deterministic and testable.
+- [x] Compare the two latest inventories (added, removed, size-changed paths)
+- [x] Parse Python source with `ast` without importing or executing it
+- [x] Extract modules, imports, classes, functions and syntax errors
+- [x] Extract Markdown headings
+- [x] Persist analysis separately, linked to the scan that produced it
+- [x] CLI commands for changes, analysis and reports
 
-## V0.2 — Add a first semantic analysis capability
-
-Only after the persistence experiment succeeds: introduce a narrowly scoped analysis (for example, summarize project structure from selected documentation) and store its provenance separately from raw observations.
+Limits: static structural analysis, not semantic understanding. Import resolution is conservative. Files larger than 1 MiB are skipped.
